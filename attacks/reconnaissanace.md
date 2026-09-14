@@ -10,7 +10,7 @@ With Ubuntu-Target and Kali Linux set up, my objective here was to do recon from
 
 
 
-
+\---
 
 
 
@@ -28,7 +28,7 @@ Defender (from ssh to Ubuntu-Target)
 
 
 
-
+\---
 
 
 
@@ -86,7 +86,7 @@ Nmap done: 1 IP address (1 host up) scanned in 4.97 seconds
 
 
 
-
+\---
 
 
 
@@ -114,7 +114,7 @@ etc.. for all ports.
 
 
 
-
+\---
 
 
 
@@ -128,7 +128,7 @@ Tcpdump was able to provide the defender with information about the source IP 19
 
 
 
-
+\---
 
 
 
@@ -144,7 +144,7 @@ This discovery tactic shows an attacker trying to understand the environment bef
 
 
 
-
+\---
 
 
 
