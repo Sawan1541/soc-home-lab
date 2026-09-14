@@ -2,9 +2,15 @@
 
 
 
+
+
 **## Objective**
 
 With Ubuntu-Target and Kali Linux set up, my objective here was to do recon from Kali to "gather information" about the target (Ubuntu-Target). From the defender's perspective, the objective here was to try and find out what scans/recon was being done from Kali.
+
+
+
+
 
 
 
@@ -19,6 +25,10 @@ Attacker (from Kali):
 Defender (from ssh to Ubuntu-Target)
 
 &#x09;1. Ran "sudo tcpdump -i enp0s8 not port 22" to show tcpdump from the nmap scan.
+
+
+
+
 
 
 
@@ -78,6 +88,8 @@ Nmap done: 1 IP address (1 host up) scanned in 4.97 seconds
 
 
 
+
+
 **## Evidence (Defender)**
 
 swan@ubuntu-target:\~$ sudo tcpdump -i enp0s8 not port 22
@@ -104,6 +116,8 @@ etc.. for all ports.
 
 
 
+
+
 **## Analysis**
 
 Nmap was able to correctly identify the Linux OS and OpenSSH software version (OpenSSH 10.2p1 Ubuntu 2ubuntu3.5) version on Ubuntu-Target.
@@ -111,6 +125,10 @@ Nmap was able to correctly identify the Linux OS and OpenSSH software version (O
 
 
 Tcpdump was able to provide the defender with information about the source IP 192.168.56.102 with source port 34370, which stays the same for every port scan. Since all SYN packets originated from the same IP, it's obvious this was an automated port scan instead of a human manually performing these checks. This is an early indicator of a potential attack. The output also shows that the target was indeed ubuntu-target.
+
+
+
+
 
 
 
@@ -123,6 +141,10 @@ Technique ID: T1046
 
 
 This discovery tactic shows an attacker trying to understand the environment before deciding what to target. This attack type fits perfectly into network reconnaisance/discovery because it lets the attacker (Kali) use port, vulnerability, and/or wordlist scans to get information about a target. In this particular case, I used port scans with nmap.
+
+
+
+
 
 
 
